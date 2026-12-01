@@ -1,3 +1,6 @@
+Change 12/01/26 - (version 1.6)
+* buildlplr.c change. Create a text file buildlplr.txt that contains a 1 when the process is running and 0 when it is finixhed. 
+
 Change 10/14/26 - (version 1.5)
 * More changes to the survey jsp generation. Now looks at SurveyQuestionGroup.DoNotDisplayHeading and does not show the SurveyQuestionGroup.Name if "Y". 
 * Also, we have a new question type of "Q" which displays only the question text, it does not create any input field(s) for the user to answer.
