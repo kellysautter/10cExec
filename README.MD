@@ -1,3 +1,6 @@
+Change 12/14/26 (version 1.7)
+* Change to Survey Group jsp. Check if the survey view is read only, and if so, disable the survey fields for view only.
+
 Change 12/01/26 - (version 1.6)
 * buildlplr.c change. Create a text file buildlplr.txt that contains a 1 when the process is running and 0 when it is finixhed. 
 
