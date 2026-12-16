@@ -1,3 +1,6 @@
+Change 12/16/26
+* Change in tzvmp1aa.c to display the view name in the MessageSend VM00101 message (when there is a registered view that is not registered in the dialog).
+
 Change 12/14/26 (version 1.7)
 * Change to Survey Group jsp. Check if the survey view is read only, and if so, disable the survey fields for view only.
 
